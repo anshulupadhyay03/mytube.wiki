@@ -4,6 +4,7 @@ https://developers.google.com/youtube/v3/docs/playlists/list
 # Request : 
 
 part : contentDetails , snippet
+
 channelId : UCD_IHEDvNMMk0Y9Kjbq3DaQ
 
 # Response : 
