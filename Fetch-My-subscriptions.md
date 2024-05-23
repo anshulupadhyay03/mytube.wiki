@@ -8,7 +8,7 @@ part: snippet
 mine: true
 
 # Response : 
-
+you will get the **"channelId": "UCD_IHEDvNMMk0Y9Kjbq3DaQ"**
 
 ```
 {
