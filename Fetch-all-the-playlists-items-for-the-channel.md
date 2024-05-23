@@ -6,7 +6,7 @@ https://developers.google.com/youtube/v3/docs/playlistItems/list
 
 part : content_details , snippet
 
-playlistId : 
+playlistId : "PL5UPPvpb6Q8d6esAKiFPHv8avfosDZUFt"
 
 # Response : 
 
