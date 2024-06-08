@@ -15,6 +15,8 @@ you will see your channel
 Now to get the short videos on this channel you have just to replace the **UC** in the channel ID to **UUSH**
 https://www.youtube.com/playlist?list=UUSHAmesXXoaHPLXJ0Ol9vEE9A
 
+### NOTE: Some channels don't have short videos you get an error from API which you have to handle.
+
 # Now the Api details 
 
 first you have to call the playlist items API 
